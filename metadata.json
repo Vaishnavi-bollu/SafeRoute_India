@@ -1,0 +1,8 @@
+{
+  "name": "Remix: SafeRoute India",
+  "description": "AI-powered real-time navigation recommending the safest route based on safety scoring, crowd density, lighting, and danger alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
